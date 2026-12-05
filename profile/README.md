@@ -2,7 +2,7 @@
 
 **Préserver, reconstruire et étudier les incendies de végétation à partir de sources vérifiables.**
 
-FireViewer est un MVP de recherche actif, né des travaux autour de l’incendie de Die. Le projet rassemble sources officielles, images autorisées, satellite et données géographiques pour conserver la chronologie et le contexte spatial d’un événement.
+FireViewer est un prototype de recherche associatif né des travaux autour de l’incendie de Die. Le projet rapproche sources officielles, images autorisées, observations satellitaires et données géographiques pour documenter la chronologie et le contexte des incendies de végétation.
 
 > **observé ≠ reconstruit ≠ simulé ≠ prédit**
 
@@ -17,17 +17,15 @@ FireViewer ne prédit pas la propagation future. Il n’est ni un service d’al
 
 ## Architecture et maturité
 
-Collecte et normalisation → preuves versionnées → vision et hypothèses géographiques → recoupement → calcul Fire State/Part.4 → revue humaine → publication dans l’atlas 2D/3D.
+**Data → Deterministic Perimeter → Simulation** est la chaîne locale de recherche. Elle relie collecte et qualification des preuves, reconstruction de périmètres et rejeu de scénarios par des paquets versionnés.
 
-Le backend conserve incidents, droits, preuves durables, révisions et décisions. Le Map Builder générique UWD fournit séparément des packages géographiques : une carte mesurée n’est pas une observation incendie. Les terrains suivent leur réception technique propre. L’atlas et ses cartes existent ; leur présence ne qualifie pas tous les nouveaux parcours de bout en bout.
-
-La simulation reste un chantier distinct en attente. Unreal n’est pas une dépendance à introduire dans le site web. Le worker historique reste transitoire ; les nouveaux algorithmes appartiennent aux composants spécialisés.
+Le backend conserve les incidents, les droits, les révisions et les décisions de publication. Le frontend porte l’atlas et les interfaces de contribution et de revue. Map Builder / SIM fournit la cartographie et le moteur de simulation depuis un projet externe. La qualification de bout en bout reste à établir.
 
 ## Dépôts et ressources
 
-L’[inventaire GitHub du 19 septembre 2026](https://github.com/fireviewer/Fireviewer_doc/blob/main/docs/public/ORGANISATION.md) comprend **18 dépôts** : 16 dépôts cœur, institutionnels, infrastructure ou transition et 2 auxiliaires Android (gestion associative et atelier d’annotation). Le producteur UWD reste externe. [Huit composants de domaine sont désormais publics](https://github.com/fireviewer/Fireviewer_doc/blob/main/docs/public/OPEN_SOURCE.md), en plus du profil et de la documentation. Les sites, le backend, les applications Android, l’infrastructure, le worker transitoire et Unreal restent privés.
-
-[Hugging Face](https://huggingface.co/fireviewer) héberge les modèles, corpus et cartes versionnés. Le [catalogue public documenté](https://github.com/fireviewer/Fireviewer_doc/blob/main/docs/public/HUGGINGFACE.md) distingue 5 modèles et 4 datasets, avec des niveaux de maturité différents. Publication, licence, résultat de benchmark et promotion runtime sont des questions séparées.
+- [Documentation publique](https://github.com/fireviewer/Fireviewer_doc), [Contracts](https://github.com/fireviewer/fireviewer-contracts) et [Fire State](https://github.com/fireviewer/fireviewer-fire-state).
+- [Inventaire et responsabilités des dépôts](https://github.com/fireviewer/Fireviewer_doc/blob/main/docs/public/REPOSITORIES.md), avec les conditions d’accès.
+- [Hugging Face](https://huggingface.co/fireviewer) et [catalogue public](https://huggingface.co/spaces/fireviewer/README/blob/main/docs/RESOURCE_INDEX.md). Commencer par les corpus V3 et les détecteurs flamme/fumée. Les modèles et corpus de la cascade V2.5 restent des références historiques.
 
 ## Gouvernance et soutien
 
@@ -40,4 +38,4 @@ Les contributions en données, géomatique, recherche, validation, accessibilit�
 **Site institutionnel : [fire-viewer.fr](https://fire-viewer.fr)**
 **Contact : contact@fire-viewer.fr**
 
-Revue documentaire : 19 septembre 2026. Aucun nouveau test fonctionnel n’est revendiqué par cette actualisation.
+Revue documentaire du 5 décembre 2026.
