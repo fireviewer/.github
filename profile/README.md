@@ -2,7 +2,9 @@
 
 **Préserver, reconstruire et étudier les incendies de végétation à partir de sources vérifiables.**
 
-FireViewer est un prototype de recherche associatif né des travaux autour de l’incendie de Die. Le projet rapproche sources officielles, images autorisées, observations satellitaires et données géographiques pour documenter la chronologie et le contexte des incendies de végétation.
+FireViewer développe des outils de simulation, de cartographie et de reconstitution des incendies de végétation. L’objectif est de proposer des ateliers où le public peut apprendre à lire les traces d’un feu, et un atlas public pour consulter l’évolution documentée des incendies passés. Ces outils sont en recherche et développement.
+
+Le projet rapproche des sources datées, des images autorisées et des données géographiques pour conserver la chronologie d’un feu et rendre visibles les lacunes du dossier.
 
 > **observé ≠ reconstruit ≠ simulé ≠ prédit**
 
@@ -38,4 +40,4 @@ Les contributions en données, géomatique, recherche, validation, accessibilit�
 **Site institutionnel : [fire-viewer.fr](https://fire-viewer.fr)**
 **Contact : contact@fire-viewer.fr**
 
-Revue documentaire du 5 décembre 2026.
+Revue documentaire du 18 décembre 2026.
