@@ -2,7 +2,7 @@
 
 **Préserver, reconstruire et étudier les incendies de végétation à partir de sources vérifiables.**
 
-FireViewer développe des outils de simulation, de cartographie et de reconstitution des incendies de végétation. L’objectif est de proposer des ateliers où le public peut apprendre à lire les traces d’un feu, et un atlas public pour consulter l’évolution documentée des incendies passés. Ces outils sont en recherche et développement.
+FireViewer développe des outils de cartographie, de reconstitution et de simulation des incendies de végétation. L’association mène aussi un chantier de jeu pédagogique : des ateliers où l’on explore les conséquences de décisions prises dans une crise fictive. Les deux chantiers sont en R&D et fonctionnent séparément.
 
 Le projet rapproche des sources datées, des images autorisées et des données géographiques pour conserver la chronologie d’un feu et rendre visibles les lacunes du dossier.
 
@@ -21,7 +21,7 @@ FireViewer ne prédit pas la propagation future. Il n’est ni un service d’al
 
 **Data → Deterministic Perimeter → Simulation** est la chaîne locale de recherche. Elle relie collecte et qualification des preuves, reconstruction de périmètres et rejeu de scénarios par des paquets versionnés.
 
-Le backend conserve les incidents, les droits, les révisions et les décisions de publication. Le frontend porte l’atlas et les interfaces de contribution et de revue. Map Builder / SIM fournit la cartographie et le moteur de simulation depuis un projet externe. La qualification de bout en bout reste à établir.
+Le jeu importe des cartes exportées de Map Builder, mais applique ses propres règles, sans moteur SIM et sans atlas. Le rejeu de recherche utilise le moteur externe SIM. L’atlas web reste une vitrine historique de cas publiés, hors des priorités actuelles.
 
 ## Dépôts et ressources
 
